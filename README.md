@@ -21,3 +21,4 @@ test.py
 | [Task 2](task2/) | Data types, type conversion, complex numbers, truthiness |
 | [Task 3](task3/) | Number systems: binary, octal and hexadecimal |
 | [Task 4](task4/) | Arithmetic operators and precedence |
+| [Task 5](task5/) | Comparison, logical, bitwise, identity and membership operators |
