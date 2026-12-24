@@ -19,3 +19,4 @@ test.py
 |---|---|
 | [Task 1](task1/) | Printing, variables, memory, naming rules |
 | [Task 2](task2/) | Data types, type conversion, complex numbers, truthiness |
+| [Task 3](task3/) | Number systems: binary, octal and hexadecimal |
