@@ -1,0 +1,10 @@
+1. Create a test folder with 
+test.py
+
+2. in the command promot type uv to add the details 
+
+3. use UV init command 
+
+4. uv add any package name eg uv add pandas to create a virtual enviroment
+
+5. Then to check if a virtual enviroment is created or not you just need to close that command prompt and open a new one , in case if it's not created then you need to run command .venv\Scripts\activate to activate the one in command prompt
